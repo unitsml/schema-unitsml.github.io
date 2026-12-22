@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
 gem "lutaml-xsd", "~> 1.1"
-gem "lutaml-model", github: "lutaml/lutaml-model", branch: "main"
+gem "lutaml", "~> 0.12.20"
 gem "moxml"
 gem "canon"
