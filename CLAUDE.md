@@ -54,7 +54,7 @@ frontend/           → Vite + Tailwind CSS project for the index page
   vite.config.js    → Builds to ../site/
 
 generate_configs.rb → Generates per-schema config YAML files + schemas_index.json
-Gemfile             → Ruby deps (lutaml-xsd, lutaml-model from GitHub main, moxml, canon)
+Gemfile             → Ruby deps (lutaml-xsd, lutaml, moxml, canon)
 Makefile            → Build orchestration
 ```
 
@@ -64,5 +64,5 @@ Makefile            → Build orchestration
 - The lutaml-xsd frontend must be pre-built (`frontend/dist/` in the gem) — the published gem may not include it; build manually if needed: `cd $(bundle show lutaml-xsd)/frontend && npm install && npm run build`
 - **xsdvi** gem generates SVG diagrams for the SPA (may show "SVG is empty!" warnings — non-blocking)
 - The `schemas` git submodule must be initialized before building
-- lutaml-xsd depends on `lutaml-model` from GitHub main (not compatible with Jekyll's liquid ~> 4.0)
+- lutaml-xsd depends on `lutaml` (not compatible with Jekyll's liquid ~> 4.0)
 - Brand colors: navy `#2d2c69`, teal `#30dfc0`, light blue `#57a0fe`
